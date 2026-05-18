@@ -1,0 +1,4 @@
+InvoiceDate,SubscriptionId,Description,Amount,Currency,CostCenter,Application
+2026-05-31,00000000-0000-0000-0000-000000000001,Azure plan usage,360.00,EUR,CC1001,payments-api
+2026-05-31,00000000-0000-0000-0000-000000000002,Indirect reseller platform fee,12.50,EUR,FINOPS,reseller-fee
+2026-05-31,00000000-0000-0000-0000-000000000002,Marketplace security scanner,42.00,EUR,CC2001,security-scanner

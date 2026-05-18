@@ -1,0 +1,28 @@
+storage_account_name    = "stfinopsexports001"
+policy_assignment_scope = "/subscriptions/00000000-0000-0000-0000-000000000001"
+
+cost_exports = {
+  app_prod = {
+    scope                   = "/subscriptions/00000000-0000-0000-0000-000000000001"
+    recurrence_period_start = "2026-01-01T00:00:00Z"
+    export_path             = "app-prod"
+  }
+  shared_services = {
+    scope                   = "/subscriptions/00000000-0000-0000-0000-000000000002"
+    recurrence_period_start = "2026-01-01T00:00:00Z"
+    export_path             = "shared-services"
+  }
+}
+
+budgets = {
+  cc1001_prod = {
+    scope          = "/subscriptions/00000000-0000-0000-0000-000000000001"
+    amount         = 2500
+    start_date     = "2026-01-01T00:00:00Z"
+    contact_emails = ["finops@example.com"]
+    filters = {
+      tag_name   = "cost_center"
+      tag_values = ["CC1001"]
+    }
+  }
+}

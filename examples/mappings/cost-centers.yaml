@@ -1,0 +1,25 @@
+cost_centers:
+  CC1001:
+    name: Product Payments
+    owner: team-payments
+  CC1002:
+    name: Product Identity
+    owner: team-identity
+  CC2001:
+    name: Corporate IT
+    owner: team-corporate-it
+  FINOPS:
+    name: FinOps Platform
+    owner: platform-team
+
+subscription_defaults:
+  00000000-0000-0000-0000-000000000001: CC1001
+  00000000-0000-0000-0000-000000000002: FINOPS
+
+shared_services:
+  shared-connectivity:
+    allocation_method: percentage
+    allocations:
+      CC1001: 0.45
+      CC1002: 0.35
+      CC2001: 0.20
